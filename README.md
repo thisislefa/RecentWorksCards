@@ -4,9 +4,11 @@
 
 **Cameo** is a sophisticated, standalone web component designed for displaying portfolio projects, case studies, or recent work in a clean, modern grid layout. Built with semantic HTML, modern CSS, and a mobile-first approach, this component provides an elegant solution for designers, developers, and agencies to showcase their work effectively.
 
+<img width="1920" height="1870" alt="cameo" src="https://github.com/user-attachments/assets/f95cfd1e-6bbd-4008-8c3b-85e39e2e42a9" />
+
 ## Live Deployment
 
-[View Component](https://thisislefa.github.io/Cameo)
+[View Component](https://lefajmofokeng.github.io/Cameo)
 
 ## Technical Specifications
 
@@ -418,5 +420,6 @@ For issues, questions, or suggestions:
 ---
 
 *Cameo represents a production-ready web component following modern development practices. Its modular design and clean separation of concerns make it suitable for integration into any web project, from simple static sites to complex web applications.*
+
 
 
